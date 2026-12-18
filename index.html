@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Resources</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #121212;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: normal;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .game-card {
+      display: block;
+      background-color: #1e1e1e;
+      border: 1px solid #333333;
+      border-radius: 10px;
+      padding: 30px 15px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background-color 0.2s ease;
+    }
+    .game-card:hover {
+      background-color: #2a2a2a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Class Resources</h1>
+
+  <div class="grid">
+    <a class="game-card" href="game1/index.html">Game 1</a>
+    <a class="game-card" href="game2/index.html">Game 2</a>
+    <a class="game-card" href="game3/index.html">Game 3</a>
+  </div>
+
+</body>
+</html>
